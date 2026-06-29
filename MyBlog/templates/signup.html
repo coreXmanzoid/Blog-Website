@@ -1,0 +1,198 @@
+{% extends "base.html" %}
+
+{% block title %}
+Sign Up
+{% endblock %}
+
+{% block content %}
+
+<div class="container-fluid">
+
+    <div class="row min-vh-100">
+
+        <!-- Left Section -->
+
+        <div class="col-lg-6 d-none d-lg-flex bg-primary text-white justify-content-center align-items-center">
+
+            <div class="text-center px-5">
+
+                <h1 class="display-4 fw-bold">
+
+                    Join Our Community
+
+                </h1>
+
+                <p class="lead mt-4">
+
+                    Create your free account and start sharing
+                    your knowledge with thousands of readers.
+
+                </p>
+
+                <i class="bi bi-person-plus-fill display-1"></i>
+
+            </div>
+
+        </div>
+
+
+        <!-- Right Section -->
+
+        <div class="col-lg-6 d-flex justify-content-center align-items-center bg-light">
+
+            <div class="card shadow-lg border-0 rounded-4 p-5"
+                 style="max-width:550px; width:100%;">
+
+                <div class="text-center mb-4">
+
+                    <h2 class="fw-bold">
+
+                        Create Account
+
+                    </h2>
+
+                    <p class="text-muted">
+
+                        Fill the information below
+
+                    </p>
+
+                </div>
+
+                <form method="POST">
+
+                    {% csrf_token %}
+
+                    <div class="mb-3">
+
+                        <label class="form-label">
+
+                            Full Name
+
+                        </label>
+
+                        <input
+                            type="text"
+                            class="form-control form-control-lg"
+                            name="name"
+                            placeholder="Enter your name"
+                            required>
+
+                    </div>
+
+                    <div class="mb-3">
+
+                        <label class="form-label">
+
+                            Date of Birth
+
+                        </label>
+
+                        <input
+                            type="date"
+                            class="form-control form-control-lg"
+                            name="DOB"
+                            placeholder="Date of Birth"
+                            required>
+
+                    </div>
+
+                    <div class="mb-3">
+
+                        <label class="form-label">
+
+                            Username
+
+                        </label>
+
+                        <input
+                            type="text"
+                            class="form-control form-control-lg"
+                            name="username"
+                            placeholder="Choose username"
+                            required>
+
+                    </div>
+
+                    <div class="mb-3">
+
+                        <label class="form-label">
+
+                            Contact Number
+
+                        </label>
+
+                        <input
+                            type="text"
+                            class="form-control form-control-lg"
+                            name="contact"
+                            placeholder="03XXXXXXXXX"
+                            required>
+
+                    </div>
+
+                    <div class="mb-3">
+
+                        <label class="form-label">
+
+                            Email Address
+
+                        </label>
+
+                        <input
+                            type="email"
+                            class="form-control form-control-lg"
+                            name="email"
+                            placeholder="example@gmail.com"
+                            required>
+
+                    </div>
+
+                    <div class="mb-4">
+
+                        <label class="form-label">
+
+                            Password
+
+                        </label>
+
+                        <input
+                            type="password"
+                            class="form-control form-control-lg"
+                            name="password"
+                            placeholder="Create password"
+                            required>
+
+                    </div>
+
+                    <button class="btn btn-primary btn-lg w-100">
+
+                        Create Account
+
+                    </button>
+
+                </form>
+
+                <hr>
+
+                <p class="text-center">
+
+                    Already have an account?
+
+                    <a href="{% url 'login' %}" class="fw-bold text-decoration-none">
+
+                        Login
+
+                    </a>
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+{% endblock %}

@@ -1,0 +1,281 @@
+{% extends "base.html" %}
+
+{% block title %}
+About Us
+{% endblock %}
+
+{% block content %}
+
+<div class="container py-5">
+
+    <!-- Hero -->
+
+    <div class="text-center mb-5">
+
+        <h1 class="display-3 fw-bold">
+
+            About MyBlog
+
+        </h1>
+
+        <p class="lead text-muted mt-3">
+
+            A place where ideas become stories and stories inspire the world.
+
+        </p>
+
+    </div>
+
+
+
+
+
+    <!-- Our Story -->
+
+    <div class="row align-items-center mb-5">
+
+        <div class="col-lg-6">
+
+            <img src="https://picsum.photos/700/500"
+                 class="img-fluid rounded shadow">
+
+        </div>
+
+        <div class="col-lg-6">
+
+            <h2 class="fw-bold">
+
+                Our Story
+
+            </h2>
+
+            <p class="text-muted mt-3">
+
+                MyBlog was created to provide writers with a simple,
+                beautiful and powerful platform to share knowledge,
+                experiences and creativity.
+
+            </p>
+
+            <p class="text-muted">
+
+                Whether you're writing tutorials, personal stories,
+                travel experiences or technology articles, MyBlog
+                helps your voice reach readers around the globe.
+
+            </p>
+
+        </div>
+
+    </div>
+
+
+
+
+
+    <!-- Features -->
+
+    <div class="text-center mb-4">
+
+        <h2 class="fw-bold">
+
+            Why Choose Us?
+
+        </h2>
+
+    </div>
+
+    <div class="row g-4 mb-5">
+
+        <div class="col-md-4">
+
+            <div class="card shadow border-0 h-100">
+
+                <div class="card-body text-center">
+
+                    <i class="bi bi-pencil-square display-4 text-primary"></i>
+
+                    <h4 class="mt-3">
+
+                        Easy Writing
+
+                    </h4>
+
+                    <p class="text-muted">
+
+                        Create blogs with an easy and clean interface.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="col-md-4">
+
+            <div class="card shadow border-0 h-100">
+
+                <div class="card-body text-center">
+
+                    <i class="bi bi-chat-heart display-4 text-danger"></i>
+
+                    <h4 class="mt-3">
+
+                        Community
+
+                    </h4>
+
+                    <p class="text-muted">
+
+                        Connect with readers and interact through comments.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="col-md-4">
+
+            <div class="card shadow border-0 h-100">
+
+                <div class="card-body text-center">
+
+                    <i class="bi bi-phone display-4 text-success"></i>
+
+                    <h4 class="mt-3">
+
+                        Responsive
+
+                    </h4>
+
+                    <p class="text-muted">
+
+                        Perfect experience on desktop, tablet and mobile.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+
+
+    <!-- Statistics -->
+
+    <div class="row text-center mb-5">
+
+        <div class="col-md-3">
+
+            <h1 class="text-primary">
+
+                1000+
+
+            </h1>
+
+            <p>Blogs Published</p>
+
+        </div>
+
+        <div class="col-md-3">
+
+            <h1 class="text-success">
+
+                500+
+
+            </h1>
+
+            <p>Active Writers</p>
+
+        </div>
+
+        <div class="col-md-3">
+
+            <h1 class="text-danger">
+
+                20K+
+
+            </h1>
+
+            <p>Monthly Readers</p>
+
+        </div>
+
+        <div class="col-md-3">
+
+            <h1 class="text-warning">
+
+                24/7
+
+            </h1>
+
+            <p>Support</p>
+
+        </div>
+
+    </div>
+
+
+
+
+
+    <!-- Team -->
+
+    <div class="text-center mb-4">
+
+        <h2 class="fw-bold">
+
+            Meet Our Team
+
+        </h2>
+
+    </div>
+
+    <div class="row g-4">
+
+        {% for i in "123" %}
+
+        <div class="col-md-4">
+
+            <div class="card border-0 shadow">
+
+                <img src="https://picsum.photos/400/350?random={{ forloop.counter }}"
+                     class="card-img-top">
+
+                <div class="card-body text-center">
+
+                    <h4>
+
+                        Team Member
+
+                    </h4>
+
+                    <p class="text-muted">
+
+                        Full Stack Developer
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        {% endfor %}
+
+    </div>
+
+</div>
+
+{% endblock %}
